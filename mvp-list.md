@@ -1,6 +1,6 @@
 # MVP List
 
-StarfighterPvP is a multiplayer game where players complete with each other to discover who is the best spaceship pilot. Controlling their vessels, players need to dodge/blow up space hazards while trying to destroy the other player's ship to get points. The player with the most points at the end of five two-minute rounds wins. High-scoring players may have the chance to see their names on the top all-time list shown at the end of the game. 
+StarfighterPvP is a multiplayer game where players complete with each other to discover who is the best spaceship pilot. Controlling their vessels, players need to dodge/blow up space hazards while trying to destroy the other player's ship to get points. The player with the most points at the end of five two-minute rounds wins. High-scoring players may have the chance to see their names on the all-time high score list shown at the end of the game. 
 
 ## 1. Hosting on Heroku, version control, setup, player model (07/12/2019, 1 day)
 * Implement version control, host on Heroku
