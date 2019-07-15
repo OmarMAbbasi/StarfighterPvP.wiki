@@ -1,6 +1,6 @@
 Welcome to the StarfighterPvP wiki!
 
-[StarfighterPvP live](https://dashboard.heroku.com/pipelines/2d0a34ed-4213-4c9a-8165-0ec2f55cc786)
+[StarfighterPvP live](https://starfight.herokuapp.com/)
 
 # StarfighterPvP Design Documents
 
