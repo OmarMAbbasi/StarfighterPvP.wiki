@@ -3,3 +3,9 @@ Welcome to the StarfighterPvP wiki!
 [StarfighterPvP live](https://dashboard.heroku.com/pipelines/2d0a34ed-4213-4c9a-8165-0ec2f55cc786)
 
 # StarfighterPvP Design Documents
+
+* [Schema]()
+* [Sample State]()
+* [MVP List]()
+* [Frontend Routes and Components]()
+* [Backend Routes]()
