@@ -5,7 +5,7 @@ Welcome to the StarfighterPvP wiki!
 # StarfighterPvP Design Documents
 
 * [Schema]()
-* [Sample State]()
+* [Sample State](https://github.com/OmarMAbbasi/StarfighterPvP/wiki/sample-state)
 * [MVP List]()
 * [Frontend Routes and Components]()
 * [Backend Routes]()
